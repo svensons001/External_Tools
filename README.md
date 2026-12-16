@@ -1,3 +1,4 @@
 # External Tools
 
 - [Firetraps SHIELD TV App](https://github.com/svensons001/Firetraps-Shield-TV-App) — Android TV app for an ARM64 Alpine Linux VM; GitHub Actions regenerates the runtime assets and builds the debug APK. [Permanent debug prerelease download](https://github.com/svensons001/Firetraps-Shield-TV-App/releases/tag/v0.1.10-debug.1).
+- [SHIELD BTC Miner Container (private)](https://github.com/svensons001/Shield-BTC-Miner-Container) — ARM64 Docker packaging for the BTC miner used by the Firetraps Alpine VM; access is currently restricted.
